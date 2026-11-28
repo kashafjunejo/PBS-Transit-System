@@ -1,5 +1,6 @@
 
-const API_URL = "http://localhost:5000/api";
+const BASE_URL = "https://pbs-transit-system.vercel.app";
+const API_URL = `${BASE_URL}/api`;
 
 
 // ==============================
@@ -74,7 +75,7 @@ async function loadDashboardDetails() {
 
     // Check backend connection
     try {
-        const response = await fetch("http://localhost:5000/");
+        const response = await fetch(BASE_URL);
 
         const status = document.getElementById("systemStatus");
 
@@ -86,7 +87,7 @@ async function loadDashboardDetails() {
 
     } catch (error) {
         document.getElementById("systemStatus").textContent =
-            "Disconnected - Please start your backend server.";
+            "Disconnected - Please check your backend connection.";
     }
 
 
