@@ -1,0 +1,437 @@
+
+/* ==============================
+   GLOBAL STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #F4F0E8;
+    color: #34483E;
+    min-height: 100vh;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: linear-gradient(180deg, #526B58, #34483E);
+    color: white;
+    padding: 28px 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    box-shadow: 3px 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #F4F0E8;
+    text-decoration: none;
+    padding: 14px 16px;
+    margin-bottom: 9px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #B7C5A8;
+    color: #34483E;
+    transform: translateX(4px);
+}
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.main-content {
+    margin-left: 240px;
+    padding: 35px;
+    width: calc(100% - 240px);
+    min-height: 100vh;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #34483E;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #7C897D;
+    font-size: 15px;
+}
+
+/* ==============================
+   DASHBOARD CARDS
+============================== */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.stat-card {
+    background: #FFFFFF;
+    padding: 27px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #E3E8DE;
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(82, 107, 88, 0.14);
+}
+
+.stat-card h3 {
+    color: #7C897D;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 17px;
+}
+
+.stat-card p {
+    font-size: 29px;
+    font-weight: bold;
+    color: #526B58;
+    overflow-wrap: anywhere;
+}
+
+/* ==============================
+   WELCOME SECTION
+============================== */
+
+.welcome {
+    background: #FFFFFF;
+    padding: 32px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #526B58;
+}
+
+.welcome h2 {
+    margin-bottom: 14px;
+    color: #34483E;
+    font-size: 22px;
+}
+
+.welcome p {
+    color: #7C897D;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ==============================
+   MANAGEMENT PAGES
+============================== */
+
+.page {
+    width: 100%;
+}
+
+.form-container,
+.table-container {
+    background: #FFFFFF;
+    padding: 27px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #E3E8DE;
+}
+
+.form-container h2,
+.table-container h2 {
+    color: #34483E;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+/* ==============================
+   ALL FORMS
+============================== */
+
+.form-container form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px 20px;
+}
+
+.form-container label {
+    display: block;
+    font-weight: 600;
+    color: #44564A;
+    font-size: 14px;
+}
+
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #CCD7C9;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-top: 7px;
+    background: #FFFFFF;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #526B58;
+    box-shadow: 0 0 0 3px rgba(82, 107, 88, 0.12);
+}
+
+/* ==============================
+   FORM BUTTONS
+============================== */
+
+.form-container button {
+    grid-column: 1 / -1;
+    padding: 14px;
+    background: #526B58;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s ease;
+}
+
+.form-container button:hover {
+    background: #34483E;
+    box-shadow: 0 4px 12px rgba(52, 72, 62, 0.18);
+}
+
+/* ==============================
+   TABLES
+============================== */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 600px;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #E3E8DE;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+th {
+    background: #526B58;
+    color: white;
+    font-weight: 600;
+}
+
+th:first-child {
+    border-radius: 5px 0 0 0;
+}
+
+th:last-child {
+    border-radius: 0 5px 0 0;
+}
+
+td {
+    color: #44564A;
+}
+
+tbody tr:hover {
+    background: #F1F5EE;
+}
+
+/* ==============================
+   DASHBOARD DETAILS
+============================== */
+
+.dashboard-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dashboard-details .table-container {
+    margin-top: 25px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1000px) {
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+        width: calc(100% - 190px);
+        padding: 22px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-details {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 150px;
+        padding: 20px 10px;
+    }
+
+    .sidebar h2 {
+        font-size: 19px;
+    }
+
+    .sidebar nav a {
+        padding: 11px 8px;
+        font-size: 12px;
+    }
+
+    .main-content {
+        margin-left: 150px;
+        width: calc(100% - 150px);
+        padding: 15px;
+    }
+
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container button {
+        grid-column: 1;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .form-container,
+    .table-container {
+        padding: 17px;
+    }
+}
+
+/* ==============================
+   MODERN DASHBOARD ENHANCEMENTS
+============================== */
+
+.sidebar h2 i {
+    margin-right: 8px;
+    color: #D5E2C9;
+}
+
+.sidebar nav a i {
+    width: 25px;
+    margin-right: 5px;
+}
+
+header h1 i {
+    color: #526B58;
+    margin-right: 8px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-left: 4px solid #B7C5A8;
+}
+
+.stat-info {
+    min-width: 0;
+}
+
+.stat-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    border-radius: 14px;
+    background: #EAF0E5;
+    color: #526B58;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.stat-card:hover .stat-icon {
+    background: #526B58;
+    color: white;
+}
+
+.welcome h2 i,
+.table-container h2 i {
+    color: #789477;
+    margin-right: 8px;
+}
+
+.dashboard-details .table-container,
+.system-status-card {
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(52, 72, 62, 0.07);
+}
+
+.dashboard-details .table-container h2 {
+    font-size: 18px;
+}
+
+.system-status-card {
+    margin-top: 25px;
+    border-left-color: #789477;
+}
