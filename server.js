@@ -17,7 +17,24 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Connect APIs
+// Connect to MongoDB before handling requests
+app.use(async (req, res, next) => {
+    try {
+        if (mongoose.connection.readyState !== 1) {
+            await mongoose.connect(process.env.MONGO_URI);
+            console.log("MongoDB Connected Successfully!");
+        }
+        next();
+    } catch (error) {
+        console.log("MongoDB Connection Error:", error.message);
+        res.status(500).json({
+            success: false,
+            message: "Database connection failed"
+        });
+    }
+});
+
+// API routes
 app.use("/api/buses", busRoutes);
 app.use("/api/routes", routeRoutes);
 app.use("/api/passengers", passengerRoutes);
@@ -31,15 +48,6 @@ app.get("/", (req, res) => {
     res.send("PBS Transit System Backend is Running!");
 });
 
-// Connect MongoDB
-mongoose.connect(process.env.MONGO_URI)
-    .then(() => {
-        console.log("MongoDB Connected Successfully!");
-    })
-    .catch((error) => {
-        console.log("MongoDB Connection Error:", error.message);
-    });
-
 // Test database route
 app.get("/test-db", (req, res) => {
     res.json({
@@ -48,9 +56,5 @@ app.get("/test-db", (req, res) => {
     });
 });
 
-// Start server
-const PORT = process.env.PORT || 5000;
-
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
+// Export app for Vercel
+module.exports = app;
