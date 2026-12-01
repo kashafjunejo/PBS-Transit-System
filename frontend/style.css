@@ -12,8 +12,8 @@
 
 body {
     display: flex;
-    background: #F4F0E8;
-    color: #34483E;
+    background: #F5EFE6;
+    color: #49372B;
     min-height: 100vh;
 }
 
@@ -24,14 +24,14 @@ body {
 .sidebar {
     width: 240px;
     height: 100vh;
-    background: linear-gradient(180deg, #526B58, #34483E);
-    color: white;
+    background: linear-gradient(180deg, #76543E, #49372B);
+    color: #FFF9F2;
     padding: 28px 15px;
     position: fixed;
     top: 0;
     left: 0;
     overflow-y: auto;
-    box-shadow: 3px 0 15px rgba(0, 0, 0, 0.08);
+    box-shadow: 3px 0 15px rgba(73, 55, 43, 0.12);
 }
 
 .sidebar h2 {
@@ -43,7 +43,7 @@ body {
 
 .sidebar nav a {
     display: block;
-    color: #F4F0E8;
+    color: #F5EFE6;
     text-decoration: none;
     padding: 14px 16px;
     margin-bottom: 9px;
@@ -54,8 +54,8 @@ body {
 
 .sidebar nav a:hover,
 .sidebar nav a.active {
-    background: #B7C5A8;
-    color: #34483E;
+    background: #D6BFA7;
+    color: #49372B;
     transform: translateX(4px);
 }
 
@@ -76,12 +76,12 @@ header {
 
 header h1 {
     font-size: 30px;
-    color: #34483E;
+    color: #49372B;
     margin-bottom: 10px;
 }
 
 header p {
-    color: #7C897D;
+    color: #9A8777;
     font-size: 15px;
 }
 
@@ -96,21 +96,21 @@ header p {
 }
 
 .stat-card {
-    background: #FFFFFF;
+    background: #FFFCF8;
     padding: 27px;
     border-radius: 12px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
-    border: 1px solid #E3E8DE;
+    box-shadow: 0 3px 15px rgba(73, 55, 43, 0.06);
+    border: 1px solid #E8DED2;
     transition: 0.3s ease;
 }
 
 .stat-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(82, 107, 88, 0.14);
+    box-shadow: 0 8px 22px rgba(118, 84, 62, 0.14);
 }
 
 .stat-card h3 {
-    color: #7C897D;
+    color: #9A8777;
     font-size: 15px;
     font-weight: 600;
     margin-bottom: 17px;
@@ -119,7 +119,7 @@ header p {
 .stat-card p {
     font-size: 29px;
     font-weight: bold;
-    color: #526B58;
+    color: #76543E;
     overflow-wrap: anywhere;
 }
 
@@ -128,22 +128,22 @@ header p {
 ============================== */
 
 .welcome {
-    background: #FFFFFF;
+    background: #FFFCF8;
     padding: 32px;
     margin-top: 30px;
     border-radius: 12px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
-    border-left: 5px solid #526B58;
+    box-shadow: 0 3px 15px rgba(73, 55, 43, 0.06);
+    border-left: 5px solid #76543E;
 }
 
 .welcome h2 {
     margin-bottom: 14px;
-    color: #34483E;
+    color: #49372B;
     font-size: 22px;
 }
 
 .welcome p {
-    color: #7C897D;
+    color: #9A8777;
     line-height: 1.8;
     font-size: 15px;
 }
@@ -158,18 +158,18 @@ header p {
 
 .form-container,
 .table-container {
-    background: #FFFFFF;
+    background: #FFFCF8;
     padding: 27px;
     margin-top: 25px;
     margin-bottom: 25px;
     border-radius: 12px;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
-    border: 1px solid #E3E8DE;
+    box-shadow: 0 3px 15px rgba(73, 55, 43, 0.06);
+    border: 1px solid #E8DED2;
 }
 
 .form-container h2,
 .table-container h2 {
-    color: #34483E;
+    color: #49372B;
     font-size: 21px;
     margin-bottom: 22px;
 }
@@ -187,7 +187,7 @@ header p {
 .form-container label {
     display: block;
     font-weight: 600;
-    color: #44564A;
+    color: #594638;
     font-size: 14px;
 }
 
@@ -195,19 +195,20 @@ header p {
 .form-container select {
     width: 100%;
     padding: 13px;
-    border: 1px solid #CCD7C9;
+    border: 1px solid #D8C8B8;
     border-radius: 7px;
     font-size: 14px;
     margin-top: 7px;
     background: #FFFFFF;
+    color: #49372B;
     outline: none;
     transition: 0.2s ease;
 }
 
 .form-container input:focus,
 .form-container select:focus {
-    border-color: #526B58;
-    box-shadow: 0 0 0 3px rgba(82, 107, 88, 0.12);
+    border-color: #76543E;
+    box-shadow: 0 0 0 3px rgba(118, 84, 62, 0.12);
 }
 
 /* ==============================
@@ -217,7 +218,7 @@ header p {
 .form-container button {
     grid-column: 1 / -1;
     padding: 14px;
-    background: #526B58;
+    background: #76543E;
     color: white;
     border: none;
     border-radius: 7px;
@@ -229,8 +230,8 @@ header p {
 }
 
 .form-container button:hover {
-    background: #34483E;
-    box-shadow: 0 4px 12px rgba(52, 72, 62, 0.18);
+    background: #49372B;
+    box-shadow: 0 4px 12px rgba(73, 55, 43, 0.18);
 }
 
 /* ==============================
@@ -252,13 +253,13 @@ th,
 td {
     padding: 15px;
     text-align: left;
-    border-bottom: 1px solid #E3E8DE;
+    border-bottom: 1px solid #E8DED2;
     font-size: 14px;
     white-space: nowrap;
 }
 
 th {
-    background: #526B58;
+    background: #76543E;
     color: white;
     font-weight: 600;
 }
@@ -272,11 +273,11 @@ th:last-child {
 }
 
 td {
-    color: #44564A;
+    color: #594638;
 }
 
 tbody tr:hover {
-    background: #F1F5EE;
+    background: #F7F1E9;
 }
 
 /* ==============================
@@ -372,7 +373,7 @@ tbody tr:hover {
 
 .sidebar h2 i {
     margin-right: 8px;
-    color: #D5E2C9;
+    color: #E8D5C2;
 }
 
 .sidebar nav a i {
@@ -381,7 +382,7 @@ tbody tr:hover {
 }
 
 header h1 i {
-    color: #526B58;
+    color: #76543E;
     margin-right: 8px;
 }
 
@@ -390,7 +391,7 @@ header h1 i {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    border-left: 4px solid #B7C5A8;
+    border-left: 4px solid #D6BFA7;
 }
 
 .stat-info {
@@ -402,8 +403,8 @@ header h1 i {
     height: 55px;
     min-width: 55px;
     border-radius: 14px;
-    background: #EAF0E5;
-    color: #526B58;
+    background: #EFE4D8;
+    color: #76543E;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -411,20 +412,20 @@ header h1 i {
 }
 
 .stat-card:hover .stat-icon {
-    background: #526B58;
+    background: #76543E;
     color: white;
 }
 
 .welcome h2 i,
 .table-container h2 i {
-    color: #789477;
+    color: #A47C5A;
     margin-right: 8px;
 }
 
 .dashboard-details .table-container,
 .system-status-card {
     border-radius: 14px;
-    box-shadow: 0 4px 18px rgba(52, 72, 62, 0.07);
+    box-shadow: 0 4px 18px rgba(73, 55, 43, 0.07);
 }
 
 .dashboard-details .table-container h2 {
@@ -433,5 +434,5 @@ header h1 i {
 
 .system-status-card {
     margin-top: 25px;
-    border-left-color: #789477;
+    border-left-color: #A47C5A;
 }
