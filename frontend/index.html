@@ -4,51 +4,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PBS - Transit Management System</title>
+
+    <title>PBS | Transit Management System</title>
+
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-    <div class="sidebar">
-        <h2><i class="fa-solid fa-bus-simple"></i> PBS Transit</h2>
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-bus-simple"></i>
+            </div>
+
+            <div>
+                <h2>PBS Transit</h2>
+                <span>Management Portal</span>
+            </div>
+        </div>
+
+        <div class="nav-label">MAIN MENU</div>
 
         <nav>
-            <a href="#" class="active" onclick="showPage('dashboard', this)">
-                <i class="fa-solid fa-chart-line"></i> Dashboard
+            <a href="#" class="active"
+                onclick="showPage('dashboard', this)">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span>Dashboard</span>
             </a>
+
             <a href="#" onclick="showPage('buses', this)">
-                <i class="fa-solid fa-bus"></i> Buses
+                <i class="fa-solid fa-bus"></i>
+                <span>Buses</span>
             </a>
+
             <a href="#" onclick="showPage('routes', this)">
-                <i class="fa-solid fa-route"></i> Routes
+                <i class="fa-solid fa-route"></i>
+                <span>Routes</span>
             </a>
+
             <a href="#" onclick="showPage('passengers', this)">
-                <i class="fa-solid fa-users"></i> Passengers
+                <i class="fa-solid fa-users"></i>
+                <span>Passengers</span>
             </a>
+
             <a href="#" onclick="showPage('trips', this)">
-                <i class="fa-solid fa-calendar-days"></i> Trips
+                <i class="fa-solid fa-calendar-days"></i>
+                <span>Trips</span>
             </a>
+
             <a href="#" onclick="showPage('fares', this)">
-                <i class="fa-solid fa-wallet"></i> Fares
+                <i class="fa-solid fa-wallet"></i>
+                <span>Fares</span>
             </a>
+
             <a href="#" onclick="showPage('telemetry', this)">
-                <i class="fa-solid fa-location-dot"></i> GPS Telemetry
+                <i class="fa-solid fa-location-dot"></i>
+                <span>GPS Telemetry</span>
             </a>
         </nav>
-    </div>
 
+        <div class="sidebar-footer">
+            <i class="fa-solid fa-circle-check"></i>
+            Transit Management System
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
     <main class="main-content">
 
-        <!-- Dashboard -->
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <div>
+                <span class="topbar-label">PEOPLE'S BUS SERVICE</span>
+                <p>Transit Operations Portal</p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="status-dot"></span>
+                System Dashboard
+            </div>
+        </div>
+
+
+        <!-- DASHBOARD -->
         <section id="dashboard" class="page">
 
-            <header>
-                <h1>Dashboard</h1>
-                <p>People's Bus Service Management System</p>
+            <header class="page-header">
+                <div>
+                    <span class="section-label">OVERVIEW</span>
+                    <h1>Dashboard</h1>
+                    <p>Monitor and manage your transit operations.</p>
+                </div>
             </header>
 
-            <!-- Statistics -->
+
+            <!-- WELCOME BANNER -->
+            <section class="welcome dashboard-banner">
+
+                <div class="banner-content">
+                    <span class="banner-tag">
+                        <i class="fa-solid fa-sun"></i>
+                        TRANSIT MANAGEMENT
+                    </span>
+
+                    <h2>Welcome to PBS Transit</h2>
+
+                    <p>
+                        Your central platform to manage buses, routes,
+                        passengers, trips, fares and GPS activity.
+                    </p>
+                </div>
+
+                <div class="banner-icon">
+                    <i class="fa-solid fa-bus-simple"></i>
+                </div>
+
+            </section>
+
+
+            <!-- STATISTICS -->
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">SYSTEM OVERVIEW</span>
+                    <h2>Quick Statistics</h2>
+                </div>
+            </div>
+
             <section class="stats-container">
 
                 <div class="stat-card">
@@ -56,7 +144,9 @@
                         <h3>Total Buses</h3>
                         <p id="totalBuses">0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-bus"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-bus"></i>
+                    </div>
                 </div>
 
                 <div class="stat-card">
@@ -64,7 +154,9 @@
                         <h3>Total Routes</h3>
                         <p id="totalRoutes">0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-route"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
                 </div>
 
                 <div class="stat-card">
@@ -72,7 +164,9 @@
                         <h3>Total Passengers</h3>
                         <p id="totalPassengers">0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
                 </div>
 
                 <div class="stat-card">
@@ -80,7 +174,9 @@
                         <h3>Total Trips</h3>
                         <p id="totalTrips">0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-ticket"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-ticket"></i>
+                    </div>
                 </div>
 
                 <div class="stat-card">
@@ -88,7 +184,9 @@
                         <h3>Fare Collected</h3>
                         <p id="totalFare">PKR 0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                    </div>
                 </div>
 
                 <div class="stat-card">
@@ -96,25 +194,30 @@
                         <h3>GPS Records</h3>
                         <p id="totalTelemetry">0</p>
                     </div>
-                    <div class="stat-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+                    <div class="stat-icon">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                    </div>
                 </div>
 
             </section>
 
-            <!-- Welcome -->
-            <section class="welcome">
-                <h2><i class="fa-solid fa-leaf"></i> Welcome to PBS Transit System</h2>
-                <p>
-                    Manage buses, routes, passengers, trips, fares
-                    and GPS telemetry from one dashboard.
-                </p>
-            </section>
 
-            <!-- Dashboard Activity -->
+            <!-- RECENT ACTIVITY -->
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">LIVE INFORMATION</span>
+                    <h2>Recent Activity</h2>
+                </div>
+            </div>
+
             <div class="dashboard-details">
 
                 <div class="table-container">
-                    <h2><i class="fa-solid fa-bus"></i> Recent Buses</h2>
+                    <h2>
+                        <i class="fa-solid fa-bus"></i>
+                        Recent Buses
+                    </h2>
+
                     <table>
                         <thead>
                             <tr>
@@ -127,8 +230,13 @@
                     </table>
                 </div>
 
+
                 <div class="table-container">
-                    <h2><i class="fa-solid fa-location-crosshairs"></i> Latest GPS Activity</h2>
+                    <h2>
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                        Latest GPS Activity
+                    </h2>
+
                     <table>
                         <thead>
                             <tr>
@@ -141,8 +249,13 @@
                     </table>
                 </div>
 
+
                 <div class="table-container">
-                    <h2><i class="fa-solid fa-receipt"></i> Recent Fare Transactions</h2>
+                    <h2>
+                        <i class="fa-solid fa-receipt"></i>
+                        Recent Fare Transactions
+                    </h2>
+
                     <table>
                         <thead>
                             <tr>
@@ -155,9 +268,16 @@
                     </table>
                 </div>
 
+
                 <div class="welcome system-status-card">
-                    <h2><i class="fa-solid fa-server"></i> System Connection Status</h2>
-                    <p id="systemStatus">Checking connection...</p>
+                    <h2>
+                        <i class="fa-solid fa-server"></i>
+                        System Connection
+                    </h2>
+
+                    <p id="systemStatus">
+                        Checking connection...
+                    </p>
                 </div>
 
             </div>
@@ -165,27 +285,40 @@
         </section>
 
 
-        <!-- Bus Management -->
+        <!-- BUS MANAGEMENT -->
         <section id="buses" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-bus"></i> Bus Management</h1>
-                <p>Add and manage People's Bus Service vehicles.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">FLEET OPERATIONS</span>
+                    <h1>
+                        <i class="fa-solid fa-bus"></i>
+                        Bus Management
+                    </h1>
+                    <p>Add and manage People's Bus Service vehicles.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add New Bus</h2>
+
                 <form id="busForm">
+
                     <label>Bus Number</label>
-                    <input type="text" id="busNumber" placeholder="PBS-002" required>
+                    <input type="text" id="busNumber"
+                        placeholder="PBS-002" required>
 
                     <label>Registration Number</label>
-                    <input type="text" id="registrationNumber" placeholder="BRS-5678" required>
+                    <input type="text" id="registrationNumber"
+                        placeholder="BRS-5678" required>
 
                     <label>Route</label>
-                    <input type="text" id="busRoute" placeholder="Hyderabad to Karachi" required>
+                    <input type="text" id="busRoute"
+                        placeholder="Hyderabad to Karachi" required>
 
                     <label>Capacity</label>
-                    <input type="number" id="capacity" placeholder="50" min="1" required>
+                    <input type="number" id="capacity"
+                        placeholder="50" min="1" required>
 
                     <label>Status</label>
                     <select id="busStatus">
@@ -193,12 +326,16 @@
                         <option value="Inactive">Inactive</option>
                     </select>
 
-                    <button type="submit">Add Bus</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-plus"></i> Add Bus
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All Buses</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -212,33 +349,48 @@
                     <tbody id="busTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
 
-        <!-- Route Management -->
+        <!-- ROUTE MANAGEMENT -->
         <section id="routes" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-route"></i> Route Management</h1>
-                <p>Add and manage People's Bus Service routes.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">ROUTE OPERATIONS</span>
+                    <h1>
+                        <i class="fa-solid fa-route"></i>
+                        Route Management
+                    </h1>
+                    <p>Add and manage People's Bus Service routes.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add New Route</h2>
+
                 <form id="routeForm">
+
                     <label>Route Number</label>
-                    <input type="text" id="routeNumber" placeholder="R-002" required>
+                    <input type="text" id="routeNumber"
+                        placeholder="R-002" required>
 
                     <label>Starting Location</label>
-                    <input type="text" id="startLocation" placeholder="Hyderabad" required>
+                    <input type="text" id="startLocation"
+                        placeholder="Hyderabad" required>
 
                     <label>Ending Location</label>
-                    <input type="text" id="endLocation" placeholder="Karachi" required>
+                    <input type="text" id="endLocation"
+                        placeholder="Karachi" required>
 
                     <label>Distance (KM)</label>
-                    <input type="number" id="distance" placeholder="160" min="1" required>
+                    <input type="number" id="distance"
+                        placeholder="160" min="1" required>
 
                     <label>Fare (PKR)</label>
-                    <input type="number" id="routeFare" placeholder="500" min="1" required>
+                    <input type="number" id="routeFare"
+                        placeholder="500" min="1" required>
 
                     <label>Status</label>
                     <select id="routeStatus">
@@ -246,12 +398,16 @@
                         <option value="Inactive">Inactive</option>
                     </select>
 
-                    <button type="submit">Add Route</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-plus"></i> Add Route
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All Routes</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -266,27 +422,40 @@
                     <tbody id="routeTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
 
-        <!-- Passenger Management -->
+        <!-- PASSENGER MANAGEMENT -->
         <section id="passengers" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-users"></i> Passenger Management</h1>
-                <p>Add and manage passenger records.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">CUSTOMER RECORDS</span>
+                    <h1>
+                        <i class="fa-solid fa-users"></i>
+                        Passenger Management
+                    </h1>
+                    <p>Add and manage passenger records.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add New Passenger</h2>
+
                 <form id="passengerForm">
+
                     <label>Passenger Name</label>
-                    <input type="text" id="passengerName" placeholder="Ali Ahmed" required>
+                    <input type="text" id="passengerName"
+                        placeholder="Ali Ahmed" required>
 
                     <label>CNIC</label>
-                    <input type="text" id="cnic" placeholder="4210112345671" required>
+                    <input type="text" id="cnic"
+                        placeholder="4210112345671" required>
 
                     <label>Phone Number</label>
-                    <input type="text" id="phoneNumber" placeholder="03001234567" required>
+                    <input type="text" id="phoneNumber"
+                        placeholder="03001234567" required>
 
                     <label>Passenger Type</label>
                     <select id="passengerType">
@@ -295,12 +464,16 @@
                         <option value="Senior Citizen">Senior Citizen</option>
                     </select>
 
-                    <button type="submit">Add Passenger</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-user-plus"></i> Add Passenger
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All Passengers</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -313,33 +486,47 @@
                     <tbody id="passengerTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
 
-        <!-- Trip Management -->
+        <!-- TRIP MANAGEMENT -->
         <section id="trips" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-calendar-days"></i> Trip Management</h1>
-                <p>Add and manage bus trips and schedules.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">SCHEDULE MANAGEMENT</span>
+                    <h1>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        Trip Management
+                    </h1>
+                    <p>Add and manage bus trips and schedules.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add New Trip</h2>
+
                 <form id="tripForm">
+
                     <label>Bus Number</label>
-                    <input type="text" id="tripBusNumber" placeholder="PBS-001" required>
+                    <input type="text" id="tripBusNumber"
+                        placeholder="PBS-001" required>
 
                     <label>Route Number</label>
-                    <input type="text" id="tripRouteNumber" placeholder="R-001" required>
+                    <input type="text" id="tripRouteNumber"
+                        placeholder="R-001" required>
 
                     <label>Trip Date</label>
                     <input type="date" id="tripDate" required>
 
                     <label>Departure Time</label>
-                    <input type="text" id="departureTime" placeholder="09:00 AM" required>
+                    <input type="text" id="departureTime"
+                        placeholder="09:00 AM" required>
 
                     <label>Arrival Time</label>
-                    <input type="text" id="arrivalTime" placeholder="12:00 PM" required>
+                    <input type="text" id="arrivalTime"
+                        placeholder="12:00 PM" required>
 
                     <label>Trip Status</label>
                     <select id="tripStatus">
@@ -349,12 +536,16 @@
                         <option value="Cancelled">Cancelled</option>
                     </select>
 
-                    <button type="submit">Add Trip</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-plus"></i> Add Trip
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All Trips</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -369,21 +560,32 @@
                     <tbody id="tripTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
 
-        <!-- Fare Management -->
+        <!-- FARE MANAGEMENT -->
         <section id="fares" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-wallet"></i> Fare Management</h1>
-                <p>Record and manage passenger fare transactions.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">PAYMENT OPERATIONS</span>
+                    <h1>
+                        <i class="fa-solid fa-wallet"></i>
+                        Fare Management
+                    </h1>
+                    <p>Record and manage passenger fare transactions.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add New Fare Transaction</h2>
+
                 <form id="fareForm">
+
                     <label>Passenger Name</label>
-                    <input type="text" id="farePassengerName" placeholder="Ali Ahmed" required>
+                    <input type="text" id="farePassengerName"
+                        placeholder="Ali Ahmed" required>
 
                     <label>Select Trip</label>
                     <select id="fareTripId" required>
@@ -391,7 +593,8 @@
                     </select>
 
                     <label>Fare Amount (PKR)</label>
-                    <input type="number" id="fareAmount" placeholder="500" min="1" required>
+                    <input type="number" id="fareAmount"
+                        placeholder="500" min="1" required>
 
                     <label>Payment Method</label>
                     <select id="paymentMethod" required>
@@ -406,12 +609,16 @@
                         <option value="Pending">Pending</option>
                     </select>
 
-                    <button type="submit">Add Fare</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-plus"></i> Add Fare
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All Fare Transactions</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -425,40 +632,59 @@
                     <tbody id="fareTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
 
-        <!-- GPS Telemetry Management -->
+        <!-- GPS TELEMETRY -->
         <section id="telemetry" class="page" style="display: none;">
-            <header>
-                <h1><i class="fa-solid fa-location-dot"></i> GPS Telemetry Management</h1>
-                <p>Record and monitor bus location and speed information.</p>
+
+            <header class="page-header">
+                <div>
+                    <span class="section-label">LOCATION MONITORING</span>
+                    <h1>
+                        <i class="fa-solid fa-location-dot"></i>
+                        GPS Telemetry Management
+                    </h1>
+                    <p>Record and monitor bus location and speed information.</p>
+                </div>
             </header>
 
             <div class="form-container">
                 <h2>Add GPS Record</h2>
+
                 <form id="telemetryForm">
+
                     <label>Bus Number</label>
-                    <input type="text" id="telemetryBusNumber" placeholder="PBS-001" required>
+                    <input type="text" id="telemetryBusNumber"
+                        placeholder="PBS-001" required>
 
                     <label>Latitude</label>
-                    <input type="number" id="latitude" placeholder="25.3960" step="any" required>
+                    <input type="number" id="latitude"
+                        placeholder="25.3960" step="any" required>
 
                     <label>Longitude</label>
-                    <input type="number" id="longitude" placeholder="68.3578" step="any" required>
+                    <input type="number" id="longitude"
+                        placeholder="68.3578" step="any" required>
 
                     <label>Speed (KM/H)</label>
-                    <input type="number" id="speed" placeholder="45" min="0" step="any" required>
+                    <input type="number" id="speed"
+                        placeholder="45" min="0" step="any" required>
 
                     <label>Current Location</label>
-                    <input type="text" id="gpsLocation" placeholder="Hyderabad" required>
+                    <input type="text" id="gpsLocation"
+                        placeholder="Hyderabad" required>
 
-                    <button type="submit">Add GPS Record</button>
+                    <button type="submit">
+                        <i class="fa-solid fa-plus"></i> Add GPS Record
+                    </button>
+
                 </form>
             </div>
 
             <div class="table-container">
                 <h2>All GPS Records</h2>
+
                 <table>
                     <thead>
                         <tr>
@@ -472,10 +698,14 @@
                     <tbody id="telemetryTableBody"></tbody>
                 </table>
             </div>
+
         </section>
 
     </main>
 
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
+
 </body>
 </html>
